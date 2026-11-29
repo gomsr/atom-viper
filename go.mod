@@ -4,7 +4,7 @@ go 1.23.1
 
 require (
 	github.com/alice52/jasypt-go v1.0.7
-	github.com/fsnotify/fsnotify v1.9.0
+	github.com/fsnotify/fsnotify v1.10.1
 	github.com/spf13/viper v1.20.1
 )
 
